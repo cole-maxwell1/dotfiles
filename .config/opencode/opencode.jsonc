@@ -291,6 +291,18 @@
   "lsp": true,
   "formatter": true,
   "model": "llamacpp/qwen4-35b-a3b",
+  "agents": {
+    "title": {
+      "model": "llamacpp/qwen4-35b-a3b#fast",
+    },
+    "summary": {
+      "model": "llamacpp/qwen4-35b-a3b#fast",
+    },
+  },
+  "compaction": {
+    "auto": true,
+    "background": false,
+  },
   "share": "disabled",
   "snapshots": true,
   "plugins": ["@slkiser/opencode-quota@latest"],
@@ -312,7 +324,7 @@
             "input": ["text"],
             "output": ["text"],
           },
-          "limit": { "context": 65536, "output": 8192 },
+          "limit": { "context": 65536, "output": 16384 },
           // Round-trip prior reasoning in the field llama.cpp uses
           "compatibility": { "reasoningField": "reasoning_content" },
           // Qwen's thinking-mode sampling values
@@ -324,7 +336,7 @@
           },
           "variants": [
             {
-              // Select as llamacpp/qwen4#fast for quick, non-thinking tasks
+              // Select as llamacpp/qwen4-35b-a3b#fast for quick, non-thinking tasks
               "id": "fast",
               "body": {
                 "chat_template_kwargs": { "enable_thinking": false },
