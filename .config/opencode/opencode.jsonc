@@ -205,35 +205,6 @@
         "type": "remote",
         "url": "https://developers.openai.com/mcp",
       },
-      "zai-mcp-server": {
-        "type": "local",
-        "command": ["npx", "-y", "@z_ai/mcp-server"],
-        "environment": {
-          "Z_AI_API_KEY": "{env:ZAI_API_KEY}",
-          "Z_AI_MODE": "ZAI",
-        },
-      },
-      "web-search-prime": {
-        "type": "remote",
-        "url": "https://api.z.ai/api/mcp/web_search_prime/mcp",
-        "headers": {
-          "Authorization": "Bearer {env:ZAI_API_KEY}",
-        },
-      },
-      "web-reader": {
-        "type": "remote",
-        "url": "https://api.z.ai/api/mcp/web_reader/mcp",
-        "headers": {
-          "Authorization": "Bearer {env:ZAI_API_KEY}",
-        },
-      },
-      "zread": {
-        "type": "remote",
-        "url": "https://api.z.ai/api/mcp/zread/mcp",
-        "headers": {
-          "Authorization": "Bearer {env:ZAI_API_KEY}",
-        },
-      },
       "playwright": {
         "type": "local",
         "disabled": false,
@@ -307,7 +278,7 @@
   "snapshots": true,
   "plugins": ["@slkiser/opencode-quota@latest"],
   "providers": {
-    "zai": {},
+
     "openai": {},
     "llamacpp": {
       "name": "llama.cpp (local)",
@@ -321,10 +292,10 @@
           "name": "Qwen4 35B-A3B",
           "capabilities": {
             "tools": true,
-            "input": ["text"],
+            "input": ["text", "image"],
             "output": ["text"],
           },
-          "limit": { "context": 65536, "output": 16384 },
+          "limit": { "context": 131072, "output": 16384 },
           // Round-trip prior reasoning in the field llama.cpp uses
           "compatibility": { "reasoningField": "reasoning_content" },
           // Qwen's thinking-mode sampling values
