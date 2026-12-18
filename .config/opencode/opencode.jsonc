@@ -215,11 +215,6 @@
         "disabled": false,
         "command": ["npx", "-y", "chrome-devtools-mcp@latest"],
       },
-      "primevue": {
-        "type": "local",
-        "disabled": false,
-        "command": ["npx", "-y", "@primevue/mcp@4.5.5"],
-      },
       "ibmi-server": {
         "type": "local",
         "command": [
