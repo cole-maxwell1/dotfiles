@@ -235,6 +235,7 @@
           "DB2i_HOST": "{env:DB2i_HOST}",
           "DB2i_USER": "{env:DB2i_USER}",
           "DB2i_PASS": "{env:DB2i_PASS}",
+          "DB2i_IGNORE_UNAUTHORIZED": "{env:DB2i_IGNORE_UNAUTHORIZED}",
           "DB2i_PORT": "8076",
           "YAML_ALLOW_DUPLICATE_SOURCES": "true",
           "SELECTED_TOOLSETS": "catalog",
