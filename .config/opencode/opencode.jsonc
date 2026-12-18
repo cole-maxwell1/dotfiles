@@ -218,7 +218,7 @@
       "primevue": {
         "type": "local",
         "disabled": false,
-        "command": ["npx", "-y", "@primevue/mcp"],
+        "command": ["npx", "-y", "@primevue/mcp@4.5.5"],
       },
       "ibmi-server": {
         "type": "local",
@@ -278,7 +278,6 @@
   "snapshots": true,
   "plugins": ["@slkiser/opencode-quota@latest"],
   "providers": {
-
     "openai": {},
     "llamacpp": {
       "name": "llama.cpp (local)",
